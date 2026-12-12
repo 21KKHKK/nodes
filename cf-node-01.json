@@ -1,0 +1,16 @@
+[
+  {
+    "name": "cf-node-01",
+    "type": "vless",
+    "server": "cf-node-01.k2739856949.workers.dev",
+    "port": 443,
+    "uuid": "11911704-c010-46d9-b3d4-68560e318bfb",
+    "encryption": "none",
+    "network": "ws",
+    "path": "/?ed=2048",
+    "host": "cf-node-01.k2739856949.workers.dev",
+    "tls": true,
+    "sni": "cf-node-01.k2739856949.workers.dev",
+    "skip-cert-verify": false
+  }
+]
