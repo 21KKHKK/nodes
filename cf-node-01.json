@@ -1,1 +1,20 @@
-{"dns": {"servers": [{"tag": "dns-direct", "type": "udp", "server": "119.29.29.29"}], "rules": [{"domain_suffix": ["workers.dev"], "server": "dns-direct"}]}, "inbounds": [{"type": "vless", "tag": "vless-in", "listen": "::", "listen_port": 443, "users": [{"uuid": "11911704-c010-46d9-b3d4-68560e318bfb", "flow": "xtls-rprx-vision"}], "tcp_fast_open": true, "transport": {"type": "ws", "path": "/?ed=2048", "headers": {"Host": "cf-node-01.k2739856949.workers.dev"}}, "tls": {"enabled": true, "server_name": "cf-node-01.k2739856949.workers.dev", "insecure": false}}], "outbounds": [{"type": "direct", "tag": "direct"}], "route": {"auto_detect_interface": true}}
+[
+    {
+          "type": "vless",
+          "tag": "cf-node-01",
+          "server": "cf-node-01.k2739856949.workers.dev",
+          "server_port": 443,
+          "uuid": "11911704-c010-46d9-b3d4-68560e318bfb",
+          "flow": "xtls-rprx-vision",
+          "tls": {
+                  "enabled": true,
+                  "server_name": "cf-node-01.k2739856949.workers.dev",
+                  "utls": { "enabled": true, "fingerprint": "chrome" }
+          },
+          "transport": {
+                  "type": "ws",
+                  "path": "/?ed=2048",
+                  "headers": { "Host": "cf-node-01.k2739856949.workers.dev" }
+          }
+    }
+]
